@@ -1,2 +1,2 @@
 # Bugs
-* A l'ouverture du projet, ![ligne getFile dans l'editeur](https://photos.app.goo.gl/pWdPaijRJYSTuyfp6)
+* A l'ouverture du projet, ![[wiki-imgs/learn_error.json]]
