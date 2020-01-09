@@ -1,1 +1,2 @@
-hello
+# Bugs
+* A l'ouverture du projet, ![ligne getFile dans l'editeur](https://photos.google.com/share/AF1QipPyWDxNXoBZ2CpdFrdffCLaTbIgmRgsKCe2JCZ7FpRj3SZIBOigS7r4SsRcjO2G2g/photo/AF1QipNk6tsWgtQtDgLmpAFzX645-NFLAeS17BJORGE?key=OFdnb29HQjNJbC1PRkxoRW8wMWZsdlZES3l6d01B)
