@@ -6,3 +6,4 @@ Enfin, il a été demandé de documenter :
 * le projet lui-même -> _l'usage non technique_ 🗒
 * comment il fonctionne techniquement -> _l'usage technique_ 🛠
 * un "audit" de comparaison de notre application. 🎤
+* [les modifications effectuées](https://github.com/Snouzy/Snouzy-P8-foundins-bugs-and-test/wiki/Bugs,-tests-&-am%C3%A9liorations) 
