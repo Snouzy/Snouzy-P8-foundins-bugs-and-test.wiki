@@ -31,14 +31,28 @@ L'application ne reconnaissait pas la fonction. En recherchant dans le code, dan
 
 
 
-***
 
-# Test
-lorem ipsum
-lorem ipsum
+# Tests
+## Les tests unitaires : 
+
 lorem ipsum
 
-***
+lorem ipsum
+
+lorem ipsum
+
+## Les tests de performance : 
+
+lorem ipsum
+
+lorem ipsum
+
+lorem ipsum
+
 # Optimisations
+## XX optimisations ont été réalisées : 
 lorem ipsum
+
+lorem ipsum
+
 lorem ipsum
