@@ -9,3 +9,5 @@ getFile('learn.json', Learn);
 ```
 
 * Correction d'un bug qui ne rendait pas possible le clique sur la flèche afin de séléctionner toutes les tâches d'un seul coup : [ajout d'un id à l'`input`](https://github.com/Snouzy/Snouzy-P8-foundins-bugs-and-test/commit/9e2b717619cf0469ae14f70a5817d6eb38a0c8cd) checkbox afin de se comporter normalement.
+
+* Correction d'un bug où il n'était pas impossible que l'ID d'un todo soit le même pour un nouveau item créer. En effet, il n'y avait aucune sécurité préalable à ce comportement. [(Vérification que l'ID donné pour le nouvel item ne soit pas le même que pour un autre dans la todo-list). ](https://github.com/Snouzy/Snouzy-P8-foundins-bugs-and-test/commit/1fd487708d7f1bbf999f33fb52479a76c97be788)
