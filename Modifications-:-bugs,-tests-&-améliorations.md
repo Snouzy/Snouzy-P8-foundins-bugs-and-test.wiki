@@ -8,7 +8,7 @@ Après des recherches, le fichier learn.json n'est tout simplement pas présent 
 ```js
 getFile('learn.json', Learn);
 ```
-**A NOTER : ** Cette ligne se trouve à la ligne 248 dans `./node-modules/todomvc-common/base.js`. Les node-modules étant dans .gitignore, lors de l'exécution du `npm install` sur votre machine, vous aurez l'erreur.
+**A NOTER :** Cette ligne se trouve à la ligne 248 dans `./node-modules/todomvc-common/base.js`. Les node-modules étant dans `.gitignore`, lors de l'exécution du `npm install` sur votre machine, vous aurez l'erreur.
 
 
 * Correction d'une erreur de syntaxe : lors de l'ajout d'un item à la todolist, une erreur apparaissait dans la console : 
