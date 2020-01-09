@@ -1,2 +1,2 @@
 # Bugs
-* A l'ouverture du projet, [[![error_learn.json](wiki-imgs/getFile-learnjson.PNG)]]
+* A l'ouverture du projet, [[wiki-imgs/getFile-learnjson.PNG]]
