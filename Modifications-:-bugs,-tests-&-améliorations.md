@@ -14,7 +14,7 @@ getFile('learn.json', Learn);
 * Correction d'une erreur de syntaxe : lors de l'ajout d'un item à la todolist, une erreur apparaissait dans la console : 
 
 ![self-addItem-is-not-a-function](https://user-images.githubusercontent.com/32961176/72088950-74798800-330b-11ea-8588-c1b705aaee5d.PNG)
-L'application ne reconnaissait pas la fonction. En recherchant dans le code, dans le fichier Controller.js, il se trouve que [la méthode "addItem" possédait 3 "d"](https://github.com/Snouzy/Snouzy-P8-foundins-bugs-and-test/commit/e7d83d1ee805f45bb4f04c19d2a125de6f3c1b70).
+L'application ne reconnaissait pas la fonction. En recherchant dans le code, dans le fichier `Controller.js`, il se trouve que [la méthode "addItem" possédait 3 "d"](https://github.com/Snouzy/Snouzy-P8-foundins-bugs-and-test/commit/e7d83d1ee805f45bb4f04c19d2a125de6f3c1b70).
 
 
 * Correction d'un bug qui ne rendait pas possible le clique sur la flèche afin de séléctionner toutes les tâches d'un seul coup : [ajout d'un id à l'`input`](https://github.com/Snouzy/Snouzy-P8-foundins-bugs-and-test/commit/9e2b717619cf0469ae14f70a5817d6eb38a0c8cd) checkbox afin de se comporter normalement.
