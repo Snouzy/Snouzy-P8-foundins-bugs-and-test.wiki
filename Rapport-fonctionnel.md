@@ -1,6 +1,6 @@
 ## Fonctionnement détaillé de l'application
-Cette application est une application web de todo-list, liste de tâches en français, simple et efficace, directement utilisable dans le navigateur sans devoir même s'y enregistrer.
-Ses fonctions principales sont : l'ajout, la modification et la suppression d'un ou plusieurs "todo".
+Cette application est une application web de todo-list, _"liste de tâches" en français_, simple et efficace, directement utilisable dans le navigateur sans devoir même s'y enregistrer.
+Ses fonctions principales sont : [l'ajout](https://github.com/Snouzy/Snouzy-P8-foundins-bugs-and-test/wiki/Rapport-fonctionnel/_edit#ajouter-un-todo-), [la modification](https://github.com/Snouzy/Snouzy-P8-foundins-bugs-and-test/wiki/Rapport-fonctionnel/_edit#modifier-un-todo-) et [la suppression](https://github.com/Snouzy/Snouzy-P8-foundins-bugs-and-test/wiki/Rapport-fonctionnel/_edit#supprimer-un-todo-) d'un "todo". Il y aura aussi la possibilité de [mettre de l'ordre dans sa liste de todos](https://github.com/Snouzy/Snouzy-P8-foundins-bugs-and-test/wiki/Rapport-fonctionnel/_edit#nettoyer-la-liste-des-todos-) ou encore de [filtrer les todos selon leur statut](https://github.com/Snouzy/Snouzy-P8-foundins-bugs-and-test/wiki/Rapport-fonctionnel/_edit#filtrer-les-todos-selon-leur-statut-).
 A noter que l'application retient nos todos, à condition que l'on y accède par le même navigateur que celui avec lequel nous avons quitté l'application.
 
 Voyons donc, fonctionnalité par fonctionnalité, l'ensemble de l'application : 
@@ -47,4 +47,23 @@ Afin de supprimer un todo, une croix apparaît à droite lors du survol de celui
 
 <p>&nbsp;</p>
 
+### Nettoyer la liste des todos :
+Il est possible de faire de l'ordre dans ses todos en ne supprimant **_que ceux qui sont marqués comme "terminés"_** en cliquant sur `Clear completed` en bas à droite :
+
+![nettoyer_ses_todos](https://user-images.githubusercontent.com/32961176/72300467-2bf00080-3664-11ea-9ac6-817fa49a50d6.gif)
+
+
+<p>&nbsp;</p>
+
 ### Filtrer les todos selon leur statut :
+**Active** : affiche les todos à terminer.
+
+**Completed** : affiche les todos terminés, rayés.
+
+**All** : affiche tous les todos, peu importe leur statut.
+
+![filtrer_les_todos](https://user-images.githubusercontent.com/32961176/72299921-92741f00-3662-11ea-9bde-235af6d1833b.gif)
+
+
+<p>&nbsp;</p>
+
