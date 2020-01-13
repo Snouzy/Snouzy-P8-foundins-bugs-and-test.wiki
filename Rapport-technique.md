@@ -28,3 +28,6 @@ L'application est réalisée en suivant l'architecture MVC («modèle vue contr�
 3. `npm install` à la racine du projet
 4. Double cliquez sur `index.html`
 ## Demo
+
+## Descriptif des fichiers contenus dans `js/`:
+
