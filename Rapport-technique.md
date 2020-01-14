@@ -1,5 +1,5 @@
 ## Introduction
-L'application est réalisée en suivant l'architecture MVC («modèle vue contrôleur ») afin de séparer le code en modules, et plus précisément de séparer l’accès aux données (ici, le localStorage), la vue, affichée à l’utilisateur, et la logique de l'application.
+L'application est réalisée en suivant l'architecture MVC («modèle vue contrôleur ») afin de séparer le code en modules, et plus précisément de séparer l’accès aux données (ici, le localStorage), la vue (affichée à l’utilisateur) et la logique de l'application.
 ## Arborescence
 ```js
 |
