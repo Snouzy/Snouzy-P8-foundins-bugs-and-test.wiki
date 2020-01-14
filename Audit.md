@@ -1,1 +1,1 @@
-Hello ! 
+Durant cet audit entre notre application et celle d'un [concurrent](http://todolistme.net/), et, afin d'illustrer mes propos, je m'appuierai sur des outils comme le [Chrome DevTools](https://developers.google.com/web/tools/chrome-devtools), l’outil de test de vitesse [GTMetrix](https://gtmetrix.com/) ou encore la start-up française qui analyse les performances des sites web, [Dareboost](https://www.dareboost.com/).
