@@ -49,15 +49,7 @@ lorem ipsum
 
 <p>&nbsp;</p>
 
-## Les tests de performance : 
 
-lorem ipsum
-
-lorem ipsum
-
-lorem ipsum
-
-<p>&nbsp;</p>
 
 # Optimisations
 ## XX optimisations ont été réalisées : 
