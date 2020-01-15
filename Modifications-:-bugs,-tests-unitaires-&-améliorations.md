@@ -39,16 +39,24 @@ En effet, il n'y avait aucune sécurité préalable à ce comportement. [(Vérif
 <p>&nbsp;</p>
 
 
-# Tests
-## Les tests unitaires : 
-Plusieurs tests ont été ajoutés 
+# Les tests unitaires :
+## Ajout de 9 tests unitaires 
 
+Tous, dans le fichier `test/ControllerSpec.js`, aux lignes :
+* #52 : le test vérifie que les todos sont bien affichés.
+* #97 : le test vérifie que les todos "actives" s'affichent bien.
+* #109 : le test vérifie que les todos "completed" s'affichent bien.
+* #163 : le test vérifie que l'onglet "All" est sélectionner lorsque l'utilisateur arrive sur la page.
+* #176 : le test vérifie que l'onglet "Active" est sélectionner lorsque l'utilisateur clique dessus.
+* #189 : le test vérifie que le bouton "toggleAll" fonctionne et sélectionne toutes les todos.
+* #214 : le test vérifie que l'app met à jour la "vue".
+* #236 : le test vérifie que le todo est bien ajouté à la liste.
+* #288 : le test vérifie que le todo est bien supprimé de la liste.
 <p>&nbsp;</p>
 
 
-
 # Optimisations
-## 4 optimisations ont été réalisées : 
+## 2 optimisations ont été réalisées : 
 * ### Boucles `for` : mise en cache de la longueur des todos (`todos.length`)
 Les tests ont été réalisés, et les résultats interprétés grâce au code suivant : 
 ```js
@@ -101,3 +109,4 @@ J'ai donc remplacé ces deux boucles par une fonction qui fait la même chose : 
 
 * ### Supression du `console.log()` dans la méthode `removeItem`du fichier `controller.js` 
 La boucle ne servait qu'à console.log() le todo avec son ID. [Voir la modification](https://github.com/Snouzy/Snouzy-P8-foundins-bugs-and-test/commit/297ac99d5a195d81fe101279693092e53cfae8a1)
+
