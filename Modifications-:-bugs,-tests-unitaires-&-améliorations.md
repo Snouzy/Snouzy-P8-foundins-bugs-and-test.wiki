@@ -1,3 +1,4 @@
+
 # Bugs
 ## 5 bugs ont été trouvés dans l'application initiale : 
 
@@ -40,19 +41,14 @@ En effet, il n'y avait aucune sécurité préalable à ce comportement. [(Vérif
 
 # Tests
 ## Les tests unitaires : 
-
-lorem ipsum
-
-lorem ipsum
-
-lorem ipsum
+Plusieurs tests ont été ajoutés 
 
 <p>&nbsp;</p>
 
 
 
 # Optimisations
-## XX optimisations ont été réalisées : 
+## 4 optimisations ont été réalisées : 
 * ### Boucles `for` : mise en cache de la longueur des todos (`todos.length`)
 Les tests ont été réalisés, et les résultats interprétés grâce au code suivant : 
 ```js
@@ -91,3 +87,17 @@ Bien que **certains** navigateurs récents fassent automatiquement la manœuvre,
 * ### Suppression du dossier `todomvc-common`
 
 Le dossier n'avait aucune incidence sur l'application et était même à l'origine du bug [#1](https://github.com/Snouzy/Snouzy-P8-foundins-bugs-and-test/wiki/Modifications-%3A-bugs%2C-tests-%26-am%C3%A9liorations/_edit#1-correction-dune-erreur-404-not-found-pour-le-fichier-learnjson)
+
+
+<p>&nbsp;</p>
+
+* ### Supression de 2 boucles `while` dans `controller.js`
+Les boucles avaient pour but de retirer les espaces, s'il y en avait, au début, et à la fin du titre du todo.
+J'ai donc remplacé ces deux boucles par une fonction qui fait la même chose : la fonction `trime()`
+[Voir les modifications](https://github.com/Snouzy/Snouzy-P8-foundins-bugs-and-test/commit/3020285c24a45a9a52e09694759c15ce589ea498%5D%28https://github.com/Snouzy/Snouzy-P8-foundins-bugs-and-test/commit/3020285c24a45a9a52e09694759c15ce589ea498)
+
+
+<p>&nbsp;</p>
+
+* ### Supression du `console.log()` dans la méthode `removeItem`du fichier `controller.js` 
+La boucle ne servait qu'à console.log() le todo avec son ID. [Voir la modification](https://github.com/Snouzy/Snouzy-P8-foundins-bugs-and-test/commit/297ac99d5a195d81fe101279693092e53cfae8a1)
