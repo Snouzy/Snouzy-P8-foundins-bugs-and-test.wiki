@@ -90,12 +90,6 @@ Bien que **certains** navigateurs récents fassent automatiquement la manœuvre,
 |:-------------------:|:-----------:|:-----------:|:----------:|--------|
 | **Total**| 1826,073 ms | 1520,175 ms | 305,898ms  | ≈ +17% |
 
-<p>&nbsp;</p>
-
-* ### Suppression du dossier `todomvc-common`
-
-Le dossier n'avait aucune incidence sur l'application et était même à l'origine du bug [#1](https://github.com/Snouzy/Snouzy-P8-foundins-bugs-and-test/wiki/Modifications-%3A-bugs%2C-tests-%26-am%C3%A9liorations/_edit#1-correction-dune-erreur-404-not-found-pour-le-fichier-learnjson)
-
 
 <p>&nbsp;</p>
 
