@@ -51,7 +51,7 @@ Test validé par [GTMetrix](gtmetrix.com) qui annonce qu'une réduction totale d
 <p>&nbsp;</p>
 
 * ### Axes d'améliorations
-Bien que notre application soit plus rapide, elle possède divers axes d'amélioration par rapport à l'application du concurrent, comme 
+Bien que notre application soit plus rapide, elle est aussi moins complète et possède divers axes d'amélioration par rapport à l'application du concurrent, comme :
 * créer des listes
 * réorganiser ses todos avec le drag'n'drop
 * dater chaque todos
@@ -62,7 +62,7 @@ Bien que notre application soit plus rapide, elle possède divers axes d'amélio
 
 <p>&nbsp;</p>
 
-Que ce soit notre application, ou celle du concurrent, les deux pourraient bénéficier de changements afin d'augmenter les performances de ces dernières, les rendre "accessibles" ou encore améliorer leurs référencement naturel. Ces modifications sont :
+Que ce soit notre application, ou celle du concurrent, toutes deux pourraient bénéficier de modifications afin d'augmenter leurs performances, les rendre plus accessibles ou encore améliorer leurs référencement naturel. Ces modifications sont :
 * minifier son code JS
 * prendre en compte les attributs & balises correspondant à l’accessibilité : `<aria-hidden>`, ne pas mettre un `input` seul, etc.
 * rendre l'application responsive, grâce à l'utilisation des medias queries
