@@ -21,7 +21,7 @@ Notre page met 0.53s à charger comparé à 2.8s pour le concurrent. **A quoi ce
 
 <p>&nbsp;</p>
 
-### Première cause : Les requêtes.
+### 1. Les requêtes
 
 |          | Notre app | Todolistme |
 |:--------:|:---------:|:----------:|
@@ -31,7 +31,7 @@ Sur Todolistme, presque **la moitié** (44%) des requêtes, sont destinées à d
 
 <p>&nbsp;</p>
 
-### Deuxième cause : Le poids des fichiers.
+### 2. Le poids des fichiers
 
 |          | Notre app | Todolistme |
 |:--------:|:---------:|:----------:|
