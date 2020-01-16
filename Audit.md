@@ -47,6 +47,7 @@ J'ai fais le test avec l'image en forme de ✅ et le logiciel [Light Image Resiz
 
 Test validé par [GTMetrix](gtmetrix.com) qui annonce qu'une réduction totale de plus de 25% est possible. _(moyenne calculée par rapport au nombre total d'images)_
 
+Selon [HTTPArchive](https://www.httparchive.org/reports/page-weight), en décembre 2019, le poids moyen d'une page web était de 1,9Mo.
 
 <p>&nbsp;</p>
 
