@@ -56,7 +56,7 @@ Tous, dans le fichier `test/ControllerSpec.js`, aux lignes :
 
 
 # Optimisations
-## 2 optimisations ont été réalisées : 
+## 4 optimisations ont été réalisées : 
 * ### Boucles `for` : mise en cache de la longueur des todos (`todos.length`)
 Les tests ont été réalisés, et les résultats interprétés grâce au code suivant : 
 ```js
@@ -104,3 +104,7 @@ J'ai donc remplacé ces deux boucles par une fonction qui fait la même chose : 
 * ### Supression du `console.log()` dans la méthode `removeItem`du fichier `controller.js` 
 La boucle ne servait qu'à console.log() le todo avec son ID. [Voir la modification](https://github.com/Snouzy/Snouzy-P8-foundins-bugs-and-test/commit/297ac99d5a195d81fe101279693092e53cfae8a1)
 
+<p>&nbsp;</p>
+
+* ### Modification du favicon : `.png` a été remplacé au profit du `.ico` dans le fichier `index.html`
+Dans une logique de SEO, ajouter l'extension `.ico` fait gagner des points et donc aide notre application à se positionner dans une meilleure position par rapport à ceux qui ont un `.png`.
