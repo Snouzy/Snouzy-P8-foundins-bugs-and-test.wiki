@@ -6,4 +6,4 @@ Enfin, il a été demandé de documenter :
 * Le projet en lui-même : [le rapport **non** technique](https://github.com/Snouzy/Snouzy-P8-foundins-bugs-and-test/wiki/Rapport-fonctionnel) 📃
 * Le fonctionnement technique : [le rapport technique](https://github.com/Snouzy/Snouzy-P8-foundins-bugs-and-test/wiki/Rapport-technique)🛠
 * Les changements apportés : [Les modifications](https://github.com/Snouzy/Snouzy-P8-foundins-bugs-and-test/wiki/Modifications-:-bugs,-tests-&-am%C3%A9liorations) 🔁
-* Et enfin, des comparaisons, benchmarks, résumés... : [l' audit](https://github.com/Snouzy/Snouzy-P8-foundins-bugs-and-test/wiki/Audit-:-comparaisons,-r%C3%A9sum%C3%A9s...) 🎤
+* Enfin, des comparaisons, benchmarks, résumés... : [l' audit](https://github.com/Snouzy/Snouzy-P8-foundins-bugs-and-test/wiki/Audit-:-comparaisons,-r%C3%A9sum%C3%A9s...) 🎤
