@@ -1,6 +1,6 @@
 Durant cet audit entre notre application et celle d'un [concurrent](http://todolistme.net/), et, afin d'illustrer mes propos, je m'appuierai sur des outils comme le [Chrome DevTools](https://developers.google.com/web/tools/chrome-devtools), l’outil de test de vitesse [GTMetrix](https://gtmetrix.com/) ou encore la start-up française qui analyse les performances des sites web, [Dareboost](https://www.dareboost.com/).
 
-Pour cet audit, nous comparerons l'application **optimisée**, après changements donc, et non celle de départ.
+Pour cet audit, nous comparerons notre application **optimisée**, après les divers changements effectués donc, et non celle d'origine.
 Voici un graphique qui montre, d'après les DevTools, le temps de chargement des fichiers, avant (bleu) et après les changements effectués (rouge) :
 
 ![chart_download_request](https://user-images.githubusercontent.com/32961176/72467263-d853f300-37da-11ea-9a84-24637b29c6e6.png)
