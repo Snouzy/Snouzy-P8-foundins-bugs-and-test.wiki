@@ -17,7 +17,7 @@ A gauche, notre application. A droite, celle du concurrent.
 
 ![temps_de_chargement](https://user-images.githubusercontent.com/32961176/72473321-ba8c8b00-37e6-11ea-84a5-fd2f61d92a99.gif)
 
-Notre page met 0.53s à charger comparé à 2.8s pour le concurrent. **A quoi cela est-il dû ?** : 
+Notre page met 0.73s à charger comparé à 2.8s pour le concurrent. **A quoi cela est-il dû ?** : 
 
 <p>&nbsp;</p>
 
