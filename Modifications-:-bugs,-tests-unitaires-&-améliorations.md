@@ -95,8 +95,8 @@ Bien que **certains** navigateurs récents fassent automatiquement la manœuvre,
 
 * ### Supression de 2 boucles `while` dans `controller.js`
 Les boucles avaient pour but de retirer les espaces, s'il y en avait, au début, et à la fin du titre du todo.
-J'ai donc remplacé ces deux boucles par une fonction qui fait la même chose : la fonction `trime()`
-[Voir les modifications](https://github.com/Snouzy/Snouzy-P8-foundins-bugs-and-test/commit/3020285c24a45a9a52e09694759c15ce589ea498%5D%28https://github.com/Snouzy/Snouzy-P8-foundins-bugs-and-test/commit/3020285c24a45a9a52e09694759c15ce589ea498)
+J'ai donc remplacé ces deux boucles par une fonction qui fait la même chose : la fonction `trim()`
+[Voir les modifications](https://github.com/Snouzy/Snouzy-P8-foundins-bugs-and-test/commit/3020285c24a45a9a52e09694759c15ce589ea498)
 
 
 <p>&nbsp;</p>
