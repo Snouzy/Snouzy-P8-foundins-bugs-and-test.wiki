@@ -107,4 +107,4 @@ La boucle ne servait qu'à console.log() le todo avec son ID. [Voir la modificat
 <p>&nbsp;</p>
 
 * ### Modification du favicon : `.png` a été remplacé au profit du `.ico` dans le fichier `index.html`
-Dans une logique de SEO, ajouter l'extension `.ico` fait gagner des points et donc aide notre application à se positionner dans une meilleure position par rapport à ceux qui ont un `.png`.
+Dans une logique de SEO, ajouter l'extension `.ico` fait gagner des points et donc aide notre application à se positionner dans une meilleure position par rapport à ceux qui ont un `.png`. [Voir la modification](https://github.com/Snouzy/Snouzy-P8-foundins-bugs-and-test/commit/61ce090d6ac535204b3f6ebd7bee1b74e78245c5)
