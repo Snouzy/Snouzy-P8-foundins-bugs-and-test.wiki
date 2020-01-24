@@ -40,7 +40,7 @@ En effet, il n'y avait aucune sécurité préalable à ce comportement. [(Vérif
 
 
 # Les tests unitaires :
-## Ajout de 9 tests unitaires 
+## Ajout de 10 tests unitaires 
 
 Tous, dans le fichier `test/ControllerSpec.js`, aux lignes :
 * #67 : le test vérifie que les todos sont bien affichés.
