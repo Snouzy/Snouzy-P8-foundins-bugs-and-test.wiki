@@ -29,6 +29,7 @@ L'application est réalisée en suivant l'architecture MVC («modèle vue contr�
 4. Double cliquez sur `index.html`
 ## Demo
 
+[https://todolist.snouzy.com/](https://todolist.snouzy.com/)
 ## Descriptif des fichiers contenus dans `js/`:
 
 ### app.js
@@ -94,4 +95,22 @@ Défini un modèle HTML d'un todo.
 
 
 ### view.js
-Gère l'affichage à la façon définie dans `template.js` en fonction des données récupérées depuis `controller.js` elles mêmes lues depuis `model.js`
+Gère l'affichage à la façon définie dans `template.js` en fonction des données récupérées depuis `controller.js` elles mêmes lues depuis `model.js` 
+
+Comme c'est le fichier qui gère l'affichage,  c'est bien le code HTML de la page qui sera modifiée à travers les méthodes de ce fichier.
+
+2 méthodes principales : 
+* `View.prototype.render` : en fonction des paramètres envoyés, lance la fonction attribuée.
+  *   `showEntries`  : permet d'afficher les todos.
+  *   `removeItem`  : permet d'enlever un todo.
+  *   `updateElementCount`  : met à jour le nombre de todos. ("X items left")
+  *   `clearCompletedButton`  : toggle (switch) le bouton Clear completed.
+  *   `contentBlockVisibility`  : toggle (switch) le "footer" de la todo-list (quand il y a des todos ou non)
+  *   `toggleAll`  : Sélectionne tous les éléments.
+  *   `setFilter`  : Permet de switch l'affichage des filtres.
+  *   `clearNewTodo`  : Retire le texte du nouveau todo-list.
+  *   `elementComplete`  : Permet de switch l'affichage d'un todo complété.
+  *   `editItem`  : Permet de gérer l'affichage d'un todo en cours de modification.
+  *   `editItemDone`  : Gère l'affichage d'un todo modifié terminé.
+
+* `View.prototype.bind` : Attache des évènements addEventListener aux éléments pour effectuer la mise à jour de la vue
