@@ -48,7 +48,7 @@ Tous, dans le fichier `test/ControllerSpec.js`, aux lignes :
 * #109 : le test vérifie que les todos "completed" s'affichent bien. 
 * #163 : le test vérifie que l'onglet "All" est sélectionner lorsque l'utilisateur arrive sur la page.
 * #176 : le test vérifie que l'onglet "Active" est sélectionner lorsque l'utilisateur clique dessus.
-* #189 : le test vérifie que l'onglet "Completed" est sélectionner lorsque l'utilisateur clique dessus. [Ajout perso]
+* #189 _(ajout personnel)_ : le test vérifie que l'onglet "Completed" est sélectionner lorsque l'utilisateur clique dessus.
 * #205 : le test vérifie que le bouton "toggleAll" fonctionne et sélectionne toutes les todos.
 * #230 : le test vérifie que l'app met à jour la "vue".
 * #255 : le test vérifie que le todo est bien ajouté à la liste.
